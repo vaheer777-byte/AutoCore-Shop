@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="hy" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>AUTO CORE | Ավտոպահեստամասեր ըստ VIN կոդի՝ Աբովյան, Երևան և ամբողջ ՀՀ</title>
+    <meta name="description" content="Օրիգինալ և փոխարինող ավտոպահեստամասեր ըստ VIN կոդի կամ թափքի համարի (Frame)։ Ճշգրիտ ընտրություն 10 րոպեում, առաքում Երևանում, Աբովյանում և ՀՀ բոլոր մարզերում։">
+    <meta name="keywords" content="ավտոպահեստամասեր, VIN կոդ, պահեստամասեր ըստ VIN, ավտոպահեստամասեր Երևան, Աբովյան, օրիգինալ պահեստամասեր, ավտոմեքենայի մասեր">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="AUTO CORE">
+    <meta name="google-site-verification" content="uxjRcIkAtQpAaVeQqIo6XY-kprfhe3eHXmHbBVdkCxg" />
+
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="hy_AM">
+    <meta property="og:site_name" content="AUTO CORE">
+    <meta property="og:title" content="AUTO CORE | Ավտոպահեստամասեր ըստ VIN կոդի">
+    <meta property="og:description" content="Մուտքագրեք VIN կոդը կամ Frame համարը և ստացեք ավտոպահեստամասի ճշգրիտ գինն ու առկայությունը 10 րոպեում։">
+
+    <!-- Local Business Structured Data (JSON-LD for Google) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoPartsStore",
+      "name": "AUTO CORE",
+      "description": "Օրիգինալ և փոխարինող ավտոպահեստամասերի ընտրություն և պատվերներ ըստ VIN կոդի կամ թափքի համարի։",
+      "telephone": "+37433283030",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Սուրեն Մնացականյան 1/11/7",
+        "addressLocality": "Աբովյան",
+        "addressRegion": "Կոտայքի մարզ",
+        "addressCountry": "AM"
+      },
+      "openingHours": "Mo-Su 10:00-24:00",
+      "sameAs": [
+        "https://www.instagram.com/autocore.shop/"
+      ]
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Armenian & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Armenian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <script>
+        if (window.tailwind) {
+            window.tailwind.config = {
+                theme: {
+                    extend: {
+                        fontFamily: {
+                            sans: ['"Noto Sans Armenian"', 'Inter', 'sans-serif'],
+                            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+                        },
+                        colors: {
+                            core: {
+                                dark: '#0B0F19',
+                                card: '#111827',
+                                surface: '#1F2937',
+                                border: '#374151',
+                                accent: '#F97316',
+                                accentHover: '#EA580C',
+                            }
+                        }
+                    }
+                }
+            };
+        }
+    </script>
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        html, body {
+            width: 100%;
+            min-width: 100%;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            background-color: #0B0F19;
+            color: #F3F4F6;
+            font-family: "Noto Sans Armenian", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            overflow-x: clip;
+            -webkit-tap-highlight-color: transparent;
+        }
+        button, a, input, select, textarea {
+            touch-action: manipulation;
+        }
+        button {
+            cursor: pointer;
+        }
+        .hidden {
+            display: none !important;
+        }
+        #dispatchModal {
+            z-index: 9999;
+            pointer-events: auto;
+        }
+        .core-container {
+            width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+        @media (min-width: 640px) {
+            .core-container {
+                padding-left: 1.5rem;
+                padding-right: 1.5rem;
+            }
+        }
+        @media (min-width: 1024px) {
+            .core-container {
+                padding-left: 2rem;
+                padding-right: 2rem;
+            }
+        }
+        @media (min-width: 1536px) {
+            .core-container {
+                max-width: 90rem;
+            }
+        }
+    </style>
+</head>
+<body class="w-full min-h-screen bg-core-dark text-gray-100 font-sans antialiased selection:bg-orange-500 selection:text-white">
+    <!-- ==================== HEADER / NAVIGATION ==================== -->
+    <header class="sticky top-0 z-40 w-full bg-core-dark/95 border-b border-gray-800">
+        <div class="core-container max-w-7xl">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-2">
+                <a href="#vin-form-section" class="flex items-center gap-2.5 shrink-0">
+                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-orange-500 to-amber-600 flex items-center justify-center">
+                        <i class="fa-solid fa-gear text-white text-lg sm:text-xl"></i>
+                    </div>
+                    <span class="text-lg sm:text-2xl font-extrabold tracking-wider text-white">
+                        AUTO <span class="text-orange-500">CORE</span>
+                    </span>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-gray-300">
+                    <a href="#categories" class="hover:text-orange-400 transition">Պահեստամասեր</a>
+                    <a href="#brands" class="hover:text-orange-400 transition">Մակնիշներ</a>
+                    <a href="#how-it-works" class="hover:text-orange-400 transition">Ինչպես պատվիրել</a>
+                    <a href="#contacts" class="hover:text-orange-400 transition">Կոնտակտներ</a>
+                </nav>
+
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <a id="headerPhoneLink" href="tel:+37433283030" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-gray-800 hover:bg-gray-700 text-orange-400 text-xs sm:text-sm font-bold border border-gray-700 transition">
+                        <i class="fa-solid fa-phone"></i>
+                        <span id="headerPhoneText">+374 33 28 30 30</span>
+                    </a>
+                    <a href="#vin-form-section" class="inline-flex items-center gap-1.5 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs sm:text-sm font-extrabold transition">
+                        <span>VIN Հարցում</span>
+                    </a>
+                    <button id="mobileMenuBtn" type="button" class="md:hidden p-2 rounded-xl bg-gray-800 text-gray-300 hover:text-white border border-gray-700" aria-label="Մենյու">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-core-card border-b border-gray-800 px-4 pt-2 pb-5 space-y-2">
+            <a href="#categories" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-gray-800 text-gray-200 font-medium">Պահեստամասեր</a>
+            <a href="#brands" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-gray-800 text-gray-200 font-medium">Մակնիշներ</a>
+            <a href="#how-it-works" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-gray-800 text-gray-200 font-medium">Ինչպես պատվիրել</a>
+            <a href="#contacts" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-gray-800 text-gray-200 font-medium">Կոնտակտներ</a>
+            <div class="pt-2 border-t border-gray-800">
+                <a id="mobilePhoneLink" href="tel:+37433283030" class="flex items-center justify-center gap-2 w-full py-2.5 rounded-xl bg-gray-800 text-orange-400 font-semibold">
+                    <i class="fa-solid fa-phone"></i>
+                    <span id="mobilePhoneText">+374 33 28 30 30</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION & VIN INQUIRY FORM ==================== -->
+    <section id="vin-form-section" class="relative w-full overflow-x-clip pt-6 pb-12 sm:pt-10 sm:pb-16 lg:pt-12 lg:pb-20 border-b border-gray-800">
+        <div class="relative core-container max-w-7xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-10 items-start">
+
+                <!-- Left Column: Value Proposition -->
+                <div class="lg:col-span-5 space-y-4 sm:space-y-5 pt-1">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/30 text-orange-400 text-xs font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-orange-500"></span>
+                        <span>Ճշգրիտ ընտրություն գործարանային կատալոգով</span>
+                    </div>
+
+                    <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-extrabold text-white leading-tight">
+                        Օրիգինալ և փոխարինող ավտոպահեստամասեր <span class="text-orange-500">ըստ VIN կոդի</span>
+                    </h1>
+
+                    <p class="text-sm sm:text-base lg:text-[17px] text-gray-300 leading-relaxed">
+                        Մուտքագրեք մեքենայի <strong class="text-white">VIN կոդը</strong> կամ <strong class="text-white">թափքի համարը (Frame)</strong> և ստացեք ճշգրիտ գինն ու առկայությունը <strong class="text-white">10 րոպեում</strong>։
+                    </p>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+                        <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-core-card border border-gray-800">
+                            <div class="w-9 h-9 rounded-xl bg-orange-500/15 text-orange-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v7.8z"/></svg>
+                            </div>
+                            <div class="min-w-0 flex-1">
+                                <h3 class="text-xs sm:text-[13px] font-bold text-white leading-snug break-words">100% Համապատասխանություն</h3>
+                                <p class="text-xs text-gray-400 mt-1 leading-relaxed">Ստուգում ըստ գործարանային OEM կոդի</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-core-card border border-gray-800">
+                            <div class="w-9 h-9 rounded-xl bg-orange-500/15 text-orange-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c1.66 1.34 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+                            </div>
+                            <div class="min-w-0 flex-1">
+                                <h3 class="text-xs sm:text-[13px] font-bold text-white leading-snug">Արագ առաքում</h3>
+                                <p class="text-xs text-gray-400 mt-1 leading-relaxed">Երևանում և ՀՀ բոլոր մարզերում</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-core-card border border-gray-800">
+                            <div class="w-9 h-9 rounded-xl bg-orange-500/15 text-orange-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.99 18.54l-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z"/></svg>
+                            </div>
+                            <div class="min-w-0 flex-1">
+                                <h3 class="text-xs sm:text-[13px] font-bold text-white leading-snug">Օրիգինալ և Անալոգ</h3>
+                                <p class="text-xs text-gray-400 mt-1 leading-relaxed">Մի քանի գնային առաջարկ ըստ բյուջեի</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-core-card border border-gray-800">
+                            <div class="w-9 h-9 rounded-xl bg-orange-500/15 text-orange-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+                            </div>
+                            <div class="min-w-0 flex-1">
+                                <h3 class="text-xs sm:text-[13px] font-bold text-white leading-snug">Բոլոր մակնիշները</h3>
+                                <p class="text-xs text-gray-400 mt-1 leading-relaxed">Եվրոպական, Ճապոնական, ԱՄՆ, Կորեական</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive VIN Inquiry Card -->
+                <div class="lg:col-span-7 min-w-0">
+                    <div id="vinFormCard" class="bg-core-card border-2 border-gray-800 rounded-2xl sm:rounded-3xl p-4 sm:p-6 lg:p-8 shadow-xl transition-colors duration-200">
+                        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-gray-800">
+                            <div class="min-w-0">
+                                <h2 class="text-base sm:text-xl lg:text-2xl font-bold text-white flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-orange-500 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h2v12H2V6zm3 0h1v12H5V6zm2 0h3v12H7V6zm4 0h1v12h-1V6zm3 0h2v12h-2V6zm3 0h1v12h-1V6zm2 0h3v12h-3V6z"/></svg>
+                                    <span>Պահեստամասի հարցում</span>
+                                </h2>
+                                <p class="text-xs sm:text-sm text-gray-400 mt-1">Լրացրեք տվյալները և ուղարկեք մեզ հարմար եղանակով</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-[11px] sm:text-xs font-semibold shrink-0">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                                <span>Մենեջերը օնլայն է</span>
+                            </span>
+                        </div>
+
+                        <form id="vinInquiryForm" class="space-y-5" novalidate onsubmit="return false;">
+                            <!-- Form Error Alert Box -->
+                            <div id="formErrorBox" class="hidden p-3.5 rounded-xl bg-red-500/15 border border-red-500/40 text-red-300 text-xs sm:text-sm flex items-start gap-2.5">
+                                <span class="font-bold text-red-400 shrink-0">!</span>
+                                <span id="formErrorText"></span>
+                            </div>
+
+                            <!-- VIN / Frame Input Field -->
+                            <div>
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                                    <label for="vinInput" class="block text-sm font-semibold text-gray-200">
+                                        VIN կոդ կամ թափքի համար (Frame) <span class="text-orange-500">*</span>
+                                    </label>
+                                    <div class="flex items-center gap-2 sm:gap-3">
+                                        <button type="button" id="vinHelpToggle" class="text-xs text-orange-400 hover:text-orange-300 underline decoration-dotted flex items-center gap-1">
+                                            <i class="fa-solid fa-circle-question"></i>
+                                            <span>Որտե՞ղ գտնել</span>
+                                        </button>
+                                        <span id="vinCounter" class="text-xs font-mono font-bold px-2.5 py-0.5 rounded bg-gray-800 text-gray-400 border border-gray-700">
+                                            17 նիշ (VIN) կամ Frame
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <!-- Collapsible VIN / Frame Help Box -->
+                                <div id="vinHelpBox" class="hidden mb-2.5 p-3 rounded-xl bg-gray-800/90 border border-gray-700 text-xs text-gray-300 leading-relaxed space-y-1.5">
+                                    <p><strong class="text-orange-400">1. Ստանդարտ VIN կոդ (17 նիշ)՝</strong> բաղկացած է լատինական տառերից և թվերից (առանց I, O, Q տառերի)։ Նշված է տեխանձնագրում և դիմապակու ներքևի անկյունում։</p>
+                                    <p><strong class="text-orange-400">2. Ճապոնական թափքի համար (Frame)՝</strong> օրինակ՝ <span class="font-mono text-white">NT30-123456</span> կամ <span class="font-mono text-white">JZX100-1234567</span>։ Նշված է տեխանձնագրում և շարժիչի խցիկի ցուցանակի վրա։</p>
+                                </div>
+
+                                <div class="relative">
+                                    <input type="text" id="vinInput" maxlength="17" placeholder="Օրինակ՝ WDB2020181A123456 կամ NT30-123456" autocomplete="off" spellcheck="false" class="w-full px-4 py-3.5 pr-12 rounded-xl bg-gray-900/90 border border-gray-700 text-white font-mono text-base sm:text-lg tracking-wider uppercase placeholder:text-gray-600 placeholder:font-sans placeholder:tracking-normal placeholder:text-xs sm:placeholder:text-sm focus:outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition">
+                                    <div id="vinStatusIcon" class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-500">
+                                        <i class="fa-solid fa-car"></i>
+                                    </div>
+                                </div>
+                                <p id="vinFeedback" class="text-xs text-gray-400 mt-1.5 min-h-[18px]">
+                                    Ընդունվում են թե՛ 17-նիշանի VIN կոդեր, թե՛ ճապոնական մեքենաների թափքի համարներ (օր.՝ NT30-123456)։
+                                </p>
+                            </div>
+
+                            <!-- Row: Car Make/Model & Category -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="carModelInput" class="block text-sm font-semibold text-gray-200 mb-1.5">
+                                        Մակնիշ / Մոդել / Տարեթիվ
+                                    </label>
+                                    <input type="text" id="carModelInput" placeholder="Օրինակ՝ BMW F30 2014 (ըստ ցանկության)" class="w-full px-4 py-3 rounded-xl bg-gray-900/90 border border-gray-700 text-white text-sm placeholder:text-gray-500 focus:outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition">
+                                </div>
+
+                                <div>
+                                    <label for="categorySelect" class="block text-sm font-semibold text-gray-200 mb-1.5">
+                                        Պահեստամասի բաժինը
+                                    </label>
+                                    <select id="categorySelect" class="w-full px-4 py-3 rounded-xl bg-gray-900/90 border border-gray-700 text-white text-sm focus:outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition">
+                                        <option value="Ընդհանուր / Չնշված">Ընտրեք կատեգորիան (ըստ ցանկության)</option>
+                                        <option value="Շարժիչի մասեր">Շարժիչի մասեր</option>
+                                        <option value="Ընթացային մաս">Ընթացային մաս (Խադավո)</option>
+                                        <option value="Արգելակման համակարգ">Արգելակման համակարգ</option>
+                                        <option value="Յուղեր և ֆիլտրեր">Յուղեր և ֆիլտրեր</option>
+                                        <option value="Էլեկտրականություն">Էլեկտրականություն և սենսորներ</option>
+                                        <option value="Թափքի դետալներ և լուսարձակներ">Թափքի դետալներ և լուսարձակներ</option>
+                                        <option value="Հովացման համակարգ">Հովացման համակարգ</option>
+                                        <option value="Փոխանցման տուփ">Փոխանցման տուփ</option>
+                                        <option value="Այլ">Այլ պահեստամաս</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Part Description Textarea -->
+                            <div>
+                                <label for="partsInput" class="block text-sm font-semibold text-gray-200 mb-1.5">
+                                    Անհրաժեշտ պահեստամաս(եր)ը <span class="text-orange-500">*</span>
+                                </label>
+                                <textarea id="partsInput" rows="3" placeholder="Գրեք անհրաժեշտ դետալների ցանկը՝ օրինակ՝ առջևի արգելակման կոճղակներ (կալոդկա), շարժիչի յուղի ֆիլտր, ձախ հայելի..." class="w-full px-4 py-3 rounded-xl bg-gray-900/90 border border-gray-700 text-white text-sm placeholder:text-gray-500 focus:outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition resize-y"></textarea>
+                            </div>
+
+                            <!-- Row: Customer Name & Phone -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-end">
+                                <div class="flex flex-col justify-between h-full">
+                                    <label for="customerNameInput" class="block text-sm font-semibold text-gray-200 mb-1.5">
+                                        Ձեր անունը
+                                    </label>
+                                    <input type="text" id="customerNameInput" placeholder="Օրինակ՝ Արման" class="w-full px-4 py-3 rounded-xl bg-gray-900/90 border border-gray-700 text-white text-sm placeholder:text-gray-500 focus:outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition">
+                                </div>
+
+                                <div class="flex flex-col justify-between h-full">
+                                    <label for="customerPhoneInput" class="block text-sm font-semibold text-gray-200 mb-1.5">
+                                        Հեռախոսահամար (հետադարձ կապի համար)
+                                    </label>
+                                    <input type="tel" id="customerPhoneInput" inputmode="numeric" maxlength="9" pattern="[0-9]*" placeholder="033283030" class="w-full px-4 py-3 rounded-xl bg-gray-900/90 border border-gray-700 text-white text-sm placeholder:text-gray-500 focus:outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 transition">
+                                </div>
+                            </div>
+
+                            <!-- Action Buttons: WhatsApp, Telegram, Viber, Instagram & Copy -->
+                            <div class="pt-2 space-y-3">
+                                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                                    <!-- WhatsApp Button -->
+                                    <button type="button" id="sendWhatsappBtn" class="w-full py-3.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-gray-950 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-[#25D366]/20 transition transform active:scale-[0.99]">
+                                        <svg class="w-5 h-5 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.02c-.24.68-1.42 1.3-1.95 1.38-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.73-.65-3.05-1.32-5.04-4.4-5.19-4.6-.15-.2-1.24-1.65-1.24-3.15s.79-2.23 1.07-2.54c.28-.31.61-.39.81-.39.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.61.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.45.54-.15.15-.31.32-.13.63.18.31.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.51.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.2-.31.41-.26.69-.15.28.1 1.79.84 2.1 1 .31.15.51.23.59.36.08.13.08.76-.16 1.44z"/>
+                                        </svg>
+                                        <span>WhatsApp</span>
+                                    </button>
+
+                                    <!-- Telegram Button -->
+                                    <button type="button" id="sendTelegramBtn" class="w-full py-3.5 px-3 rounded-xl bg-[#229ED9] hover:bg-[#1d8cc2] text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-[#229ED9]/20 transition transform active:scale-[0.99]">
+                                        <svg class="w-5 h-5 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                            <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l16.01-6.16c.73-.27 1.36.17 1.12 1.27l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+                                        </svg>
+                                        <span>Telegram</span>
+                                    </button>
+
+                                    <!-- Viber Button -->
+                                    <button type="button" id="sendViberBtn" class="w-full py-3.5 px-3 rounded-xl bg-[#7360F2] hover:bg-[#624ee6] text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-[#7360F2]/25 transition transform active:scale-[0.99]">
+                                        <svg class="w-5 h-5 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                            <path d="M17.7 3.2C15.9 2.2 13.7 2 11.6 2 8.1 2 4.8 3.6 3.5 6.5c-.9 2-.8 4.8.3 6.8.5.9 1.3 1.7 2.2 2.2l-.3 3.2c-.1.4.4.7.8.5l3.1-1.7c1.2.3 2.5.5 3.8.5 3.6 0 7.1-1.7 8.4-4.7 1.3-3 .5-7.4-2.4-10.1zm-1.1 10.6c-.4.7-1.1 1.2-1.9 1.4-.6.1-1.3 0-2-.2-1.8-.6-3.5-1.7-4.8-3.2-1.1-1.3-1.9-2.9-2.2-4.6-.1-.7 0-1.4.3-2 .3-.6.9-1.1 1.6-1.3.3-.1.6 0 .8.2.4.4.8 1 1.1 1.5.2.3.1.7-.1 1l-.6.7c-.2.2-.2.5-.1.8.4.9 1.1 1.7 1.9 2.3.7.5 1.5.9 2.3 1.1.3.1.6 0 .8-.2l.6-.7c.2-.2.6-.3.9-.1.6.3 1.1.7 1.6 1.1.3.2.4.6.2.9z"/>
+                                        </svg>
+                                        <span>Viber</span>
+                                    </button>
+
+                                    <!-- Instagram Direct Button -->
+                                    <button type="button" id="sendInstagramBtn" class="w-full py-3.5 px-3 rounded-xl bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] hover:opacity-95 text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-[#fd1d1d]/25 transition transform active:scale-[0.99]">
+                                        <svg class="w-5 h-5 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                                        </svg>
+                                        <span>Instagram</span>
+                                    </button>
+                                </div>
+
+                                <!-- Secondary Copy Utility Button -->
+                                <button type="button" id="copyInquiryBtn" class="w-full py-2.5 px-4 rounded-xl bg-gray-800/80 hover:bg-gray-800 border border-gray-700 text-gray-300 hover:text-white text-xs sm:text-sm font-medium flex items-center justify-center gap-2 transition">
+                                    <i class="fa-regular fa-copy"></i>
+                                    <span>Պատճենել հարցման տեքստը (Copy)</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VISUAL PARTS CATEGORIES SECTION ==================== -->
+    <section id="categories" class="w-full py-14 sm:py-20 lg:py-24 bg-core-dark">
+        <div class="core-container max-w-7xl">
+            <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
+                <span class="text-orange-500 font-bold text-xs sm:text-sm uppercase tracking-widest">Տեսականի</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-2">Պահեստամասերի կատեգորիաներ</h2>
+                <p class="text-gray-400 text-sm sm:text-base mt-3">
+                    Սեղմեք ցանկացած բաժնի վրա՝ այն ավտոմատ ընտրելու և VIN կոդով հարցում ուղարկելու համար
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <button type="button" data-category="Շարժիչի մասեր" class="category-card group text-left p-6 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/60 hover:bg-gray-800/70 transition-all duration-200 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/10 group-hover:bg-orange-500 text-orange-500 group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-orange-400 transition-colors">Շարժիչի մասեր</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                        Մխոցներ, միջադիրներ, ատամնափոկեր (ГРМ), շղթաներ, պոմպեր, սալնիկներ
+                    </p>
+                    <div class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-orange-400 opacity-80 group-hover:opacity-100">
+                        <span>Ընտրել բաժինը</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </div>
+                </button>
+
+                <button type="button" data-category="Ընթացային մաս" class="category-card group text-left p-6 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/60 hover:bg-gray-800/70 transition-all duration-200 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/10 group-hover:bg-orange-500 text-orange-500 group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-car-burst"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-orange-400 transition-colors">Ընթացային մաս</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                        Ամորտիզատորներ, լծակներ (ռիչագ), գնդաձև հենարաններ, առանցքակալներ
+                    </p>
+                    <div class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-orange-400 opacity-80 group-hover:opacity-100">
+                        <span>Ընտրել բաժինը</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </div>
+                </button>
+
+                <button type="button" data-category="Արգելակման համակարգ" class="category-card group text-left p-6 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/60 hover:bg-gray-800/70 transition-all duration-200 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/10 group-hover:bg-orange-500 text-orange-500 group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-compact-disc"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-orange-400 transition-colors">Արգելակման համակարգ</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                        Արգելակման կոճղակներ (կալոդկա), սկավառակներ (օպորնի), սուպորտներ, խողովակներ
+                    </p>
+                    <div class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-orange-400 opacity-80 group-hover:opacity-100">
+                        <span>Ընտրել բաժինը</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </div>
+                </button>
+
+                <button type="button" data-category="Յուղեր և ֆիլտրեր" class="category-card group text-left p-6 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/60 hover:bg-gray-800/70 transition-all duration-200 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/10 group-hover:bg-orange-500 text-orange-500 group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-oil-can"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-orange-400 transition-colors">Յուղեր և ֆիլտրեր</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                        Շարժիչի և փոխանցման տուփի յուղեր, օդի, յուղի, սրահի և վառելիքի ֆիլտրեր
+                    </p>
+                    <div class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-orange-400 opacity-80 group-hover:opacity-100">
+                        <span>Ընտրել բաժինը</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </div>
+                </button>
+
+                <button type="button" data-category="Էլեկտրականություն" class="category-card group text-left p-6 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/60 hover:bg-gray-800/70 transition-all duration-200 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/10 group-hover:bg-orange-500 text-orange-500 group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-orange-400 transition-colors">Էլեկտրականություն</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                        Սենսորներ (դատչիկներ), մոմեր (սվեչա), կոճեր, գեներատոր, ստարտեր, մարտկոց
+                    </p>
+                    <div class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-orange-400 opacity-80 group-hover:opacity-100">
+                        <span>Ընտրել բաժինը</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </div>
+                </button>
+
+                <button type="button" data-category="Թափքի դետալներ և լուսարձակներ" class="category-card group text-left p-6 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/60 hover:bg-gray-800/70 transition-all duration-200 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/10 group-hover:bg-orange-500 text-orange-500 group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-car"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-orange-400 transition-colors">Թափք և լուսարձակներ</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                        Բամպերներ, թևեր, կապոտ, առջևի և հետևի լուսարձակներ, հայելիներ, ռադիատորի ցանց
+                    </p>
+                    <div class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-orange-400 opacity-80 group-hover:opacity-100">
+                        <span>Ընտրել բաժինը</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </div>
+                </button>
+
+                <button type="button" data-category="Հովացման համակարգ" class="category-card group text-left p-6 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/60 hover:bg-gray-800/70 transition-all duration-200 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/10 group-hover:bg-orange-500 text-orange-500 group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-temperature-arrow-down"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-orange-400 transition-colors">Հովացման համակարգ</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                        Ռադիատորներ, թերմոստատներ, օդափոխիչներ, անտիֆրիզ, խողովակներ
+                    </p>
+                    <div class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-orange-400 opacity-80 group-hover:opacity-100">
+                        <span>Ընտրել բաժինը</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </div>
+                </button>
+
+                <button type="button" data-category="Փոխանցման տուփ" class="category-card group text-left p-6 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/60 hover:bg-gray-800/70 transition-all duration-200 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-orange-500/10 group-hover:bg-orange-500 text-orange-500 group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-orange-400 transition-colors">Փոխանցման տուփ</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 mt-2 leading-relaxed">
+                        Կցորդման հավաքածու (սցեպլենիա), մախավիկ, ՇՌՈՒՍ-ներ, կարդանային լիսեռ
+                    </p>
+                    <div class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-orange-400 opacity-80 group-hover:opacity-100">
+                        <span>Ընտրել բաժինը</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SUPPORTED CAR BRANDS SECTION ==================== -->
+    <section id="brands" class="w-full py-14 sm:py-20 bg-core-card/50 border-y border-gray-800">
+        <div class="core-container max-w-7xl">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="text-orange-500 font-bold text-xs sm:text-sm uppercase tracking-widest">Ավտոմեքենաներ</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1.5">Սպասարկվող մակնիշներ</h2>
+                </div>
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gray-800/90 border border-gray-700 text-xs sm:text-sm text-gray-200 font-medium">
+                    <i class="fa-solid fa-globe text-orange-500"></i>
+                    <span>Եվրոպական, Ճապոնական, Ամերիկյան և Կորեական բոլոր մակնիշները</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3 sm:gap-4" id="brandsGrid">
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Mercedes-Benz</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">BMW</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Audi</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Volkswagen</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Toyota</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Lexus</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Nissan</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Honda</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Hyundai</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Kia</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Subaru</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Mazda</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Mitsubishi</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Ford</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Chevrolet</div>
+                <div class="flex items-center justify-center p-3.5 rounded-2xl bg-core-card border border-gray-800 hover:border-orange-500/40 text-gray-300 hover:text-white text-xs sm:text-sm font-bold text-center transition">Land Rover</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== HOW IT WORKS SECTION ==================== -->
+    <section id="how-it-works" class="w-full py-14 sm:py-20 lg:py-24 bg-core-dark">
+        <div class="core-container max-w-7xl">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-orange-500 font-bold text-xs sm:text-sm uppercase tracking-widest">Պարզ և արագ</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-2">Ինչպե՞ս է աշխատում պատվերը</h2>
+                <p class="text-gray-400 text-sm sm:text-base mt-3">Ընդամենը 3 պարզ քայլ՝ ճիշտ պահեստամասը ձեռք բերելու համար</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                <div class="relative p-7 rounded-3xl bg-core-card border border-gray-800">
+                    <div class="w-12 h-12 rounded-2xl bg-orange-500 text-white font-extrabold text-xl flex items-center justify-center shadow-lg shadow-orange-500/25 mb-5">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2.5">Ուղարկեք VIN կոդը</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">
+                        Լրացրեք մեքենայի 17-նիշանոց VIN կոդը կամ թափքի համարը, գրեք անհրաժեշտ դետալը և ուղարկեք մեզ WhatsApp-ով, Telegram-ով, Viber-ով կամ Instagram-ով։
+                    </p>
+                </div>
+
+                <div class="relative p-7 rounded-3xl bg-core-card border border-gray-800">
+                    <div class="w-12 h-12 rounded-2xl bg-orange-500 text-white font-extrabold text-xl flex items-center justify-center shadow-lg shadow-orange-500/25 mb-5">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2.5">Ստացեք առաջարկ 10 րոպեում</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">
+                        Մեր մասնագետները կստուգեն դետալը գործարանային ծրագրով և կառաջարկեն օրիգինալ ու որակյալ փոխարինող տարբերակներ։
+                    </p>
+                </div>
+
+                <div class="relative p-7 rounded-3xl bg-core-card border border-gray-800">
+                    <div class="w-12 h-12 rounded-2xl bg-orange-500 text-white font-extrabold text-xl flex items-center justify-center shadow-lg shadow-orange-500/25 mb-5">
+                        3
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2.5">Ստացեք պատվերը</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">
+                        Հաստատելուց հետո կարող եք ստանալ պահեստամասը արագ առաքումով Երևանում և մարզերում, կամ վերցնել մեր խանութից։
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER / CONTACTS ==================== -->
+    <footer id="contacts" class="w-full bg-core-card border-t border-gray-800 pt-12 pb-12 sm:pt-14 sm:pb-14">
+        <div class="core-container max-w-7xl">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-gray-800">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-500 to-amber-600 flex items-center justify-center">
+                            <i class="fa-solid fa-gear text-white text-xl"></i>
+                        </div>
+                        <span class="text-2xl font-extrabold tracking-wider text-white">
+                            AUTO <span class="text-orange-500">CORE</span>
+                        </span>
+                    </div>
+                    <p class="text-sm text-gray-400 leading-relaxed">
+                        Օրիգինալ և փոխարինող ավտոպահեստամասերի մասնագիտացված ընտրություն և պատվերների ընդունում ըստ մեքենայի VIN կոդի։
+                    </p>
+                </div>
+
+                <div class="space-y-3">
+                    <h4 class="text-base font-bold text-white uppercase tracking-wider mb-4">Կոնտակտային տվյալներ</h4>
+                    <div class="flex items-center gap-3 text-sm text-gray-300">
+                        <i class="fa-solid fa-location-dot text-orange-500 w-5 text-center"></i>
+                        <span id="footerAddressText">ք․ Աբովյան, Սուրեն Մնացականյան 1/11/7</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-sm text-gray-300">
+                        <i class="fa-solid fa-phone text-orange-500 w-5 text-center"></i>
+                        <a id="footerPhoneLink" href="tel:+37433283030" class="hover:text-orange-400 transition">
+                            <span id="footerPhoneText">+374 33 28 30 30</span>
+                        </a>
+                    </div>
+                    <div class="flex items-center gap-3 text-sm text-gray-300">
+                        <i class="fa-regular fa-clock text-orange-500 w-5 text-center"></i>
+                        <span id="footerHoursText">Երկուշաբթի - Կիրակի՝ 10:00 - 00:00</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-sm text-gray-300">
+                        <i class="fa-brands fa-instagram text-pink-500 w-5 text-center"></i>
+                        <a id="footerInstagramHandleLink" href="https://www.instagram.com/autocore.shop/" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 transition">
+                            <span id="footerInstagramHandleText">@autocore.shop</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="text-base font-bold text-white uppercase tracking-wider">Արագ կապ</h4>
+                    <p class="text-sm text-gray-400">Ուղարկեք տեխնիկական անձնագրի նկարը կամ VIN կոդը ուղիղ մեսենջերով․</p>
+                    <div class="flex flex-wrap gap-2.5">
+                        <a id="footerWhatsappDirect" href="https://wa.me/37433283030" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366]/25 border border-[#25D366]/40 text-[#25D366] text-xs sm:text-sm font-bold transition">
+                            <svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.02c-.24.68-1.42 1.3-1.95 1.38-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.73-.65-3.05-1.32-5.04-4.4-5.19-4.6-.15-.2-1.24-1.65-1.24-3.15s.79-2.23 1.07-2.54c.28-.31.61-.39.81-.39.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.61.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.45.54-.15.15-.31.32-.13.63.18.31.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.51.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.2-.31.41-.26.69-.15.28.1 1.79.84 2.1 1 .31.15.51.23.59.36.08.13.08.76-.16 1.44z"/>
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a id="footerTelegramDirect" href="https://t.me/+37433283030" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-[#229ED9]/15 hover:bg-[#229ED9]/25 border border-[#229ED9]/40 text-[#229ED9] text-xs sm:text-sm font-bold transition">
+                            <svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l16.01-6.16c.73-.27 1.36.17 1.12 1.27l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+                            </svg>
+                            <span>Telegram</span>
+                        </a>
+                        <a id="footerViberDirect" href="viber://chat?number=%2B37433283030" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-[#7360F2]/15 hover:bg-[#7360F2]/25 border border-[#7360F2]/40 text-[#9c8ef7] text-xs sm:text-sm font-bold transition">
+                            <svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M17.7 3.2C15.9 2.2 13.7 2 11.6 2 8.1 2 4.8 3.6 3.5 6.5c-.9 2-.8 4.8.3 6.8.5.9 1.3 1.7 2.2 2.2l-.3 3.2c-.1.4.4.7.8.5l3.1-1.7c1.2.3 2.5.5 3.8.5 3.6 0 7.1-1.7 8.4-4.7 1.3-3 .5-7.4-2.4-10.1zm-1.1 10.6c-.4.7-1.1 1.2-1.9 1.4-.6.1-1.3 0-2-.2-1.8-.6-3.5-1.7-4.8-3.2-1.1-1.3-1.9-2.9-2.2-4.6-.1-.7 0-1.4.3-2 .3-.6.9-1.1 1.6-1.3.3-.1.6 0 .8.2.4.4.8 1 1.1 1.5.2.3.1.7-.1 1l-.6.7c-.2.2-.2.5-.1.8.4.9 1.1 1.7 1.9 2.3.7.5 1.5.9 2.3 1.1.3.1.6 0 .8-.2l.6-.7c.2-.2.6-.3.9-.1.6.3 1.1.7 1.6 1.1.3.2.4.6.2.9z"/>
+                            </svg>
+                            <span>Viber</span>
+                        </a>
+                        <a id="footerInstagramDirect" href="https://www.instagram.com/autocore.shop/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-gradient-to-r from-[#833ab4]/20 via-[#fd1d1d]/20 to-[#fcb045]/20 hover:from-[#833ab4]/30 hover:to-[#fcb045]/30 border border-pink-500/40 text-pink-400 text-xs sm:text-sm font-bold transition">
+                            <svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                            </svg>
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+                <p>© <span id="currentYear">2026</span> AUTO CORE. Բոլոր իրավունքները պաշտպանված են։</p>
+                <a href="#vin-form-section" class="text-gray-400 hover:text-orange-400 transition flex items-center gap-1.5">
+                    <span>Վերադառնալ վերև</span>
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SUBMISSION PREVIEW / CONFIRMATION MODAL ==================== -->
+    <div id="dispatchModal" class="hidden fixed inset-0 flex items-center justify-center p-3 sm:p-4 bg-black/80">
+        <div class="bg-core-card border border-gray-700 rounded-3xl max-w-lg w-full p-6 shadow-2xl">
+            <div class="flex items-center justify-between pb-3 border-b border-gray-800">
+                <h3 id="dispatchModalTitle" class="text-lg font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-paper-plane text-orange-500"></i>
+                    <span>Հարցումը պատրաստ է ուղարկման</span>
+                </h3>
+                <button type="button" id="closeDispatchModal" class="p-2 rounded-lg text-gray-400 hover:text-white hover:bg-gray-800">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <div class="py-4 space-y-3">
+                <p id="dispatchModalDesc" class="text-xs sm:text-sm text-gray-300">
+                    Հաղորդագրության տեքստը միանգամից պատճենվել է։ Սեղմեք ներքևի կոճակը՝ մեսենջերը բացելու և ուղարկելու համար․
+                </p>
+                <pre id="dispatchPreviewText" class="p-4 rounded-2xl bg-gray-900 border border-gray-800 text-xs sm:text-sm text-gray-200 whitespace-pre-wrap font-sans leading-relaxed"></pre>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-end gap-3 pt-3 border-t border-gray-800">
+                <button type="button" id="modalRecopyBtn" class="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-gray-800 hover:bg-gray-700 border border-gray-700 text-emerald-400 text-sm font-semibold flex items-center justify-center gap-2 transition">
+                    <span>Պատճենել տեքստը</span>
+                </button>
+                <button type="button" id="closeDispatchModalBtn" class="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-gray-800 hover:bg-gray-700 text-gray-300 text-sm font-medium">
+                    Փակել
+                </button>
+                <a id="dispatchExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-bold text-center flex items-center justify-center gap-2">
+                    <span>Բացել մեսենջերը</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toastNotification" class="fixed bottom-4 right-3 sm:bottom-5 sm:right-5 z-50 transform translate-y-20 opacity-0 transition-transform duration-200 pointer-events-none max-w-[92vw]">
+        <div class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-gray-900 border border-emerald-500/40 text-white text-sm font-medium shadow-2xl">
+            <i class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+            <span id="toastMessage">Տեքստը պատճենվեց</span>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        (function () {
+            function setText(id, val) {
+                var el = document.getElementById(id);
+                if (el) el.textContent = val;
+            }
+            function setHref(id, val) {
+                var el = document.getElementById(id);
+                if (el) el.setAttribute('href', val);
+            }
+
+            var storeConfig = {
+                "whatsappNumber": "37433283030",
+                "telegramUsername": "+37433283030",
+                "viberNumber": "033283030",
+                "instagramUsername": "autocore.shop",
+                "displayPhone": "+374 33 28 30 30",
+                "address": "ք․ Աբովյան, Սուրեն Մնացականյան 1/11/7",
+                "workingHours": "Երկուշաբթի - Կիրակի՝ 10:00 - 00:00"
+            };
+
+            function formatViberInternational(num) {
+                var digits = String(num || '033283030').replace(/\D/g, '');
+                if (digits.indexOf('0') === 0 && digits.length === 9) {
+                    digits = '374' + digits.slice(1);
+                } else if (digits.indexOf('374') !== 0 && digits.length === 8) {
+                    digits = '374' + digits;
+                }
+                return '+' + digits;
+            }
+
+            function normalizeInstagramUsername(val) {
+                var str = String(val || 'autocore.shop').trim();
+                str = str.replace(/^https?:\/\/(www\.)?(instagram\.com|ig\.me\/m)\//i, '');
+                str = str.split('/')[0].split('?')[0].replace(/^@/, '').trim();
+                return str || 'autocore.shop';
+            }
+
+            function isMobileDevice() {
+                return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent || '');
+            }
+
+            function buildTelegramUrl(target, text) {
+                var trimmed = String(target || '+37433283030').trim();
+                var encodedText = text ? '?text=' + encodeURIComponent(text) : '';
+                if (/^\+?\d[\d\s-]+$/.test(trimmed)) {
+                    var cleanDigits = trimmed.replace(/\D/g, '');
+                    return 'https://t.me/+' + cleanDigits + encodedText;
+                }
+                var cleanUser = trimmed.replace(/^@/, '');
+                return 'https://t.me/' + encodeURIComponent(cleanUser) + encodedText;
+            }
+
+            function launchMessengerUrl(url) {
+                if (!url || url === '#') return;
+                try {
+                    var isAppScheme = /^(viber|tg|whatsapp|instagram):/i.test(url);
+                    if (isAppScheme || isMobileDevice()) {
+                        window.location.href = url;
+                        return;
+                    }
+                    var win = window.open(url, '_blank', 'noopener,noreferrer');
+                    if (!win) {
+                        window.location.href = url;
+                    }
+                } catch (err) {
+                    try {
+                        window.location.href = url;
+                    } catch (_) {}
+                }
+            }
+
+            var toastTimeout;
+            function showToast(message) {
+                var toastEl = document.getElementById('toastNotification');
+                var toastMsgEl = document.getElementById('toastMessage');
+                if (!toastEl || !toastMsgEl) return;
+                toastMsgEl.textContent = message;
+                toastEl.classList.remove('translate-y-20', 'opacity-0');
+                clearTimeout(toastTimeout);
+                toastTimeout = setTimeout(function () {
+                    toastEl.classList.add('translate-y-20', 'opacity-0');
+                }, 3500);
+            }
+
+            function copyTextToClipboard(text) {
+                if (!text) return false;
+                var success = false;
+                try {
+                    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function' && window.isSecureContext) {
+                        navigator.clipboard.writeText(text).catch(function () {});
+                    }
+                } catch (_) {}
+
+                try {
+                    var tempTextarea = document.createElement('textarea');
+                    tempTextarea.value = text;
+                    tempTextarea.setAttribute('readonly', '');
+                    tempTextarea.style.position = 'fixed';
+                    tempTextarea.style.top = '0';
+                    tempTextarea.style.left = '-9999px';
+                    tempTextarea.style.opacity = '0';
+                    document.body.appendChild(tempTextarea);
+                    tempTextarea.focus();
+                    tempTextarea.select();
+                    tempTextarea.setSelectionRange(0, tempTextarea.value.length);
+                    success = document.execCommand('copy');
+                    document.body.removeChild(tempTextarea);
+                } catch (err) {}
+                return success;
+            }
+
+            function analyzeChassisCode(code) {
+                var hasHyphen = code.indexOf('-') !== -1;
+                var isJdmFrame = /^[A-Z0-9]{2,7}-[0-9]{4,8}$/.test(code);
+                var hasForbiddenVinChars = /[IOQ]/.test(code);
+                var isStandardVin = !hasHyphen && code.length === 17 && !hasForbiddenVinChars;
+                return {
+                    hasHyphen: hasHyphen,
+                    isJdmFrame: isJdmFrame,
+                    hasForbiddenVinChars: hasForbiddenVinChars,
+                    isStandardVin: isStandardVin
+                };
+            }
+
+            function validateAndBuildMessage() {
+                var vinEl = document.getElementById('vinInput');
+                var carModelEl = document.getElementById('carModelInput');
+                var categoryEl = document.getElementById('categorySelect');
+                var partsEl = document.getElementById('partsInput');
+                var nameEl = document.getElementById('customerNameInput');
+                var phoneEl = document.getElementById('customerPhoneInput');
+                var formErrorBox = document.getElementById('formErrorBox');
+                var formErrorText = document.getElementById('formErrorText');
+
+                var vin = vinEl ? vinEl.value.trim().toUpperCase() : '';
+                var carModel = carModelEl ? carModelEl.value.trim() : '';
+                var category = categoryEl ? categoryEl.value : '';
+                var parts = partsEl ? partsEl.value.trim() : '';
+                var customerName = nameEl ? nameEl.value.trim() : '';
+                var customerPhone = phoneEl ? phoneEl.value.replace(/\D/g, '').slice(0, 9) : '';
+
+                if (formErrorBox) formErrorBox.classList.add('hidden');
+
+                if (vin.length < 8) {
+                    if (formErrorText && formErrorBox) {
+                        formErrorText.textContent = 'Խնդրում ենք մուտքագրել մեքենայի VIN կոդը (17 նիշ) կամ ճապոնական թափքի համարը (օրինակ՝ NT30-123456)։';
+                        formErrorBox.classList.remove('hidden');
+                        try { formErrorBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (_) {}
+                    }
+                    showToast('Մուտքագրեք VIN կոդը կամ Frame համարը');
+                    if (vinEl) vinEl.focus();
+                    return null;
+                }
+
+                if (!parts) {
+                    if (formErrorText && formErrorBox) {
+                        formErrorText.textContent = 'Խնդրում ենք նշել անհրաժեշտ պահեստամաս(եր)ի անվանումը։';
+                        formErrorBox.classList.remove('hidden');
+                        try { formErrorBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (_) {}
+                    }
+                    showToast('Նշեք անհրաժեշտ պահեստամասը');
+                    if (partsEl) partsEl.focus();
+                    return null;
+                }
+
+                var status = analyzeChassisCode(vin);
+                var codeLabel = status.isJdmFrame || status.hasHyphen ? 'Թափքի համար (Frame)' : 'VIN կոդ';
+
+                var lines = [
+                    'Բարև Ձեզ, AUTO CORE! Փնտրում եմ ավտոպահեստամաս՝',
+                    '🔹 ' + codeLabel + '՝ ' + vin
+                ];
+
+                if (carModel) lines.push('🚗 Մեքենա՝ ' + carModel);
+                if (category && category !== 'Ընդհանուր / Չնշված') lines.push('📂 Բաժին՝ ' + category);
+                lines.push('🔧 Պահեստամաս(եր)՝ ' + parts);
+                if (customerName) lines.push('👤 Անուն՝ ' + customerName);
+                if (customerPhone) lines.push('📞 Հեռախոս՝ ' + customerPhone);
+
+                return lines.join('\n');
+            }
+
+            var currentDispatchMessage = '';
+            var currentDispatchUrl = '';
+
+            function openDispatchModal(platform, url, message) {
+                currentDispatchMessage = message;
+                currentDispatchUrl = url;
+                copyTextToClipboard(message);
+
+                var dispatchModal = document.getElementById('dispatchModal');
+                var dispatchModalTitle = document.getElementById('dispatchModalTitle');
+                var dispatchModalDesc = document.getElementById('dispatchModalDesc');
+                var dispatchPreviewText = document.getElementById('dispatchPreviewText');
+                var dispatchExternalLink = document.getElementById('dispatchExternalLink');
+
+                if (dispatchPreviewText) dispatchPreviewText.textContent = message;
+
+                if (dispatchExternalLink) {
+                    dispatchExternalLink.setAttribute('href', url);
+                    if (platform === 'whatsapp') {
+                        dispatchExternalLink.className = 'w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-gray-950 text-sm font-extrabold text-center flex items-center justify-center gap-2';
+                        dispatchExternalLink.innerHTML = '<span>Բացել WhatsApp-ը</span>';
+                    } else if (platform === 'viber') {
+                        dispatchExternalLink.className = 'w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#7360F2] hover:bg-[#624ee6] text-white text-sm font-extrabold text-center flex items-center justify-center gap-2';
+                        dispatchExternalLink.innerHTML = '<span>Բացել Viber-ը</span>';
+                    } else if (platform === 'instagram') {
+                        dispatchExternalLink.className = 'w-full sm:w-auto px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] hover:opacity-95 text-white text-sm font-extrabold text-center flex items-center justify-center gap-2';
+                        dispatchExternalLink.innerHTML = '<span>Բացել Instagram-ը</span>';
+                    } else {
+                        dispatchExternalLink.className = 'w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#229ED9] hover:bg-[#1d8cc2] text-white text-sm font-extrabold text-center flex items-center justify-center gap-2';
+                        dispatchExternalLink.innerHTML = '<span>Բացել Telegram-ը</span>';
+                    }
+                }
+
+                if (platform === 'whatsapp') {
+                    if (dispatchModalTitle) dispatchModalTitle.innerHTML = '<span>Ուղարկել WhatsApp-ով</span>';
+                    if (dispatchModalDesc) dispatchModalDesc.textContent = '✓ Հաղորդագրության տեքստը միանգամից պատճենվեց (Copy)։ Սեղմեք ներքևի կոճակը՝ WhatsApp-ը բացելու և ուղարկելու համար․';
+                } else if (platform === 'viber') {
+                    var viberNumLabel = storeConfig.viberNumber || '033283030';
+                    if (dispatchModalTitle) dispatchModalTitle.innerHTML = '<span>Ուղարկել Viber-ով</span>';
+                    if (dispatchModalDesc) dispatchModalDesc.textContent = '✓ Հաղորդագրությունը պատճենվեց (' + viberNumLabel + ')։ Սեղմեք «Բացել Viber-ը» կոճակը և տեղադրեք (Paste) տեքստը․';
+                } else if (platform === 'instagram') {
+                    if (dispatchModalTitle) dispatchModalTitle.innerHTML = '<span>Ուղարկել Instagram-ով</span>';
+                    if (dispatchModalDesc) dispatchModalDesc.textContent = '✓ Հայտի տեքստը միանգամից պատճենվեց։ Բացվող Instagram պատուհանում սեղմեք Message / Paste (Տեղադրել) և ուղարկեք․';
+                } else {
+                    if (dispatchModalTitle) dispatchModalTitle.innerHTML = '<span>Ուղարկել Telegram-ով</span>';
+                    if (dispatchModalDesc) dispatchModalDesc.textContent = '✓ Հարցման տեքստը միանգամից պատճենվել է (Copy)։ Բացեք Telegram-ը և պարզապես տեղադրեք (Paste) հաղորդագրությունը․';
+                }
+
+                if (dispatchModal) dispatchModal.classList.remove('hidden');
+            }
+
+            function handleMessengerSend(platform) {
+                var message = validateAndBuildMessage();
+                if (!message) return;
+
+                copyTextToClipboard(message);
+
+                var url = '';
+                if (platform === 'whatsapp') {
+                    var cleanPhone = String(storeConfig.whatsappNumber || '37433283030').replace(/\D/g, '');
+                    url = 'https://wa.me/' + cleanPhone + '?text=' + encodeURIComponent(message);
+                    showToast('✓ Հաղորդագրությունը պատճենվեց։ Բացվում է WhatsApp-ը...');
+                } else if (platform === 'telegram') {
+                    url = buildTelegramUrl(storeConfig.telegramUsername, message);
+                    showToast('✓ Հաղորդագրությունը պատճենվեց։ Բացվում է Telegram-ը...');
+                } else if (platform === 'viber') {
+                    var viberDigits = formatViberInternational(storeConfig.viberNumber || '033283030').replace(/^\+/, '');
+                    url = 'viber://chat?number=%2B' + viberDigits;
+                    showToast('✓ Հաղորդագրությունը պատճենվեց։ Բացվում է Viber-ը...');
+                } else if (platform === 'instagram') {
+                    var cleanIgUser = normalizeInstagramUsername(storeConfig.instagramUsername);
+                    url = 'https://ig.me/m/' + encodeURIComponent(cleanIgUser) + '/';
+                    showToast('✓ Հայտի տեքստը պատճենվեց։ Բացվում է Instagram-ի նամակագրությունը...');
+                }
+
+                openDispatchModal(platform, url, message);
+                setTimeout(function () {
+                    launchMessengerUrl(url);
+                }, 120);
+            }
+
+            function applyStoreConfig() {
+                var cleanTel = String(storeConfig.displayPhone || '+374 33 28 30 30').replace(/[^\d+]/g, '');
+                setText('headerPhoneText', storeConfig.displayPhone);
+                setHref('headerPhoneLink', 'tel:' + cleanTel);
+                setText('mobilePhoneText', storeConfig.displayPhone);
+                setHref('mobilePhoneLink', 'tel:' + cleanTel);
+                setText('footerPhoneText', storeConfig.displayPhone);
+                setHref('footerPhoneLink', 'tel:' + cleanTel);
+                setText('footerAddressText', storeConfig.address);
+                setText('footerHoursText', storeConfig.workingHours);
+
+                var waClean = String(storeConfig.whatsappNumber || '37433283030').replace(/\D/g, '');
+                var viberIntl = formatViberInternational(storeConfig.viberNumber || '033283030');
+                var igClean = normalizeInstagramUsername(storeConfig.instagramUsername);
+
+                setHref('footerWhatsappDirect', 'https://wa.me/' + waClean);
+                setHref('footerTelegramDirect', buildTelegramUrl(storeConfig.telegramUsername, ''));
+                setHref('footerViberDirect', 'viber://chat?number=' + encodeURIComponent(viberIntl));
+                setHref('footerInstagramDirect', 'https://www.instagram.com/' + igClean + '/');
+                setHref('footerInstagramHandleLink', 'https://www.instagram.com/' + igClean + '/');
+                setText('footerInstagramHandleText', '@' + igClean);
+            }
+
+            function scrollToFormAndHighlight() {
+                var section = document.getElementById('vin-form-section');
+                var vinFormCard = document.getElementById('vinFormCard');
+                if (section) {
+                    try { section.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (_) {}
+                }
+                if (vinFormCard) {
+                    vinFormCard.classList.add('border-orange-500', 'ring-4', 'ring-orange-500/20');
+                    setTimeout(function () {
+                        vinFormCard.classList.remove('border-orange-500', 'ring-4', 'ring-orange-500/20');
+                    }, 1600);
+                }
+            }
+
+            var touchStartX = 0;
+            var touchStartY = 0;
+            var touchMoved = false;
+            var lastTouchHandledAt = 0;
+
+            function handleTouchStart(e) {
+                if (e.touches && e.touches.length > 0) {
+                    touchStartX = e.touches[0].clientX;
+                    touchStartY = e.touches[0].clientY;
+                    touchMoved = false;
+                }
+            }
+
+            function handleTouchMove(e) {
+                if (!touchMoved && e.touches && e.touches.length > 0) {
+                    var dx = Math.abs(e.touches[0].clientX - touchStartX);
+                    var dy = Math.abs(e.touches[0].clientY - touchStartY);
+                    if (dx > 10 || dy > 10) {
+                        touchMoved = true;
+                    }
+                }
+            }
+
+            function handleInteractiveAction(e) {
+                if (e.type === 'touchend') {
+                    if (touchMoved) return;
+                    lastTouchHandledAt = Date.now();
+                } else if (e.type === 'click' && (Date.now() - lastTouchHandledAt) < 450) {
+                    return;
+                }
+
+                var target = e.target;
+                if (!target || !target.closest) return;
+
+                var btn = target.closest('button, a, .category-card');
+                if (!btn) return;
+
+                var id = btn.id;
+
+                if (id === 'sendWhatsappBtn') {
+                    if (e.cancelable) e.preventDefault();
+                    handleMessengerSend('whatsapp');
+                    return;
+                }
+                if (id === 'sendTelegramBtn') {
+                    if (e.cancelable) e.preventDefault();
+                    handleMessengerSend('telegram');
+                    return;
+                }
+                if (id === 'sendViberBtn') {
+                    if (e.cancelable) e.preventDefault();
+                    handleMessengerSend('viber');
+                    return;
+                }
+                if (id === 'sendInstagramBtn') {
+                    if (e.cancelable) e.preventDefault();
+                    handleMessengerSend('instagram');
+                    return;
+                }
+                if (id === 'copyInquiryBtn') {
+                    if (e.cancelable) e.preventDefault();
+                    var msg = validateAndBuildMessage();
+                    if (msg) {
+                        copyTextToClipboard(msg);
+                        showToast('Հարցման տեքստը պատճենվեց։ Կարող եք տեղադրել ցանկացած տեղ։');
+                    }
+                    return;
+                }
+                if (id === 'mobileMenuBtn') {
+                    if (e.cancelable) e.preventDefault();
+                    var mobileMenu = document.getElementById('mobileMenu');
+                    if (mobileMenu) mobileMenu.classList.toggle('hidden');
+                    return;
+                }
+                if (btn.classList.contains('mobile-nav-link')) {
+                    var menuEl = document.getElementById('mobileMenu');
+                    if (menuEl) menuEl.classList.add('hidden');
+                    return;
+                }
+                if (id === 'vinHelpToggle') {
+                    if (e.cancelable) e.preventDefault();
+                    var helpBox = document.getElementById('vinHelpBox');
+                    if (helpBox) helpBox.classList.toggle('hidden');
+                    return;
+                }
+                if (btn.classList.contains('category-card')) {
+                    if (e.cancelable) e.preventDefault();
+                    var selectedCat = btn.getAttribute('data-category');
+                    var categorySelect = document.getElementById('categorySelect');
+                    if (selectedCat && categorySelect) {
+                        categorySelect.value = selectedCat;
+                    }
+                    scrollToFormAndHighlight();
+                    setTimeout(function () {
+                        var vinInput = document.getElementById('vinInput');
+                        var partsEl = document.getElementById('partsInput');
+                        if (vinInput && vinInput.value.length < 8) {
+                            vinInput.focus();
+                        } else if (partsEl) {
+                            partsEl.focus();
+                        }
+                    }, 400);
+                    return;
+                }
+                if (id === 'dispatchExternalLink') {
+                    if (e.cancelable) e.preventDefault();
+                    if (currentDispatchMessage) {
+                        copyTextToClipboard(currentDispatchMessage);
+                    }
+                    var targetUrl = currentDispatchUrl || btn.getAttribute('href');
+                    launchMessengerUrl(targetUrl);
+                    return;
+                }
+                if (id === 'modalRecopyBtn') {
+                    if (e.cancelable) e.preventDefault();
+                    if (currentDispatchMessage) {
+                        copyTextToClipboard(currentDispatchMessage);
+                        showToast('✓ Հաղորդագրության տեքստը կրկին պատճենվեց');
+                    }
+                    return;
+                }
+                if (id === 'closeDispatchModal' || id === 'closeDispatchModalBtn') {
+                    if (e.cancelable) e.preventDefault();
+                    var dModal = document.getElementById('dispatchModal');
+                    if (dModal) dModal.classList.add('hidden');
+                    return;
+                }
+            }
+
+            document.addEventListener('touchstart', handleTouchStart, { passive: true });
+            document.addEventListener('touchmove', handleTouchMove, { passive: true });
+            document.addEventListener('touchend', handleInteractiveAction, { passive: false });
+            document.addEventListener('click', handleInteractiveAction, false);
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') {
+                    var dModal = document.getElementById('dispatchModal');
+                    var mMenu = document.getElementById('mobileMenu');
+                    if (dModal && !dModal.classList.contains('hidden')) dModal.classList.add('hidden');
+                    if (mMenu && !mMenu.classList.contains('hidden')) mMenu.classList.add('hidden');
+                }
+            });
+
+            function initApp() {
+                setText('currentYear', String(new Date().getFullYear()));
+                applyStoreConfig();
+
+                var customerPhoneInput = document.getElementById('customerPhoneInput');
+                if (customerPhoneInput) {
+                    customerPhoneInput.addEventListener('keydown', function (e) {
+                        if (e.ctrlKey || e.metaKey || e.altKey) return;
+                        var allowedKeys = ['Backspace', 'Delete', 'Tab', 'Escape', 'Enter', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End'];
+                        if (allowedKeys.indexOf(e.key) !== -1) return;
+                        if (!/^[0-9]$/.test(e.key)) {
+                            e.preventDefault();
+                        }
+                    });
+                    customerPhoneInput.addEventListener('input', function (e) {
+                        var digitsOnly = e.target.value.replace(/\D/g, '').slice(0, 9);
+                        if (e.target.value !== digitsOnly) {
+                            e.target.value = digitsOnly;
+                        }
+                    });
+                }
+
+                var vinInput = document.getElementById('vinInput');
+                var vinCounter = document.getElementById('vinCounter');
+                var vinStatusIcon = document.getElementById('vinStatusIcon');
+                var vinFeedback = document.getElementById('vinFeedback');
+                var defaultVinHint = 'Ընդունվում են թե՛ 17-նիշանի VIN կոդեր, թե՛ ճապոնական մեքենաների թափքի համարներ (օր.՝ NT30-123456)։';
+
+                if (vinInput) {
+                    vinInput.addEventListener('input', function (e) {
+                        var raw = e.target.value.toUpperCase();
+                        var sanitized = raw.replace(/[^A-Z0-9-]/g, '').replace(/-+/g, '-').slice(0, 17);
+                        e.target.value = sanitized;
+
+                        var len = sanitized.length;
+                        var status = analyzeChassisCode(sanitized);
+
+                        if (!vinCounter || !vinFeedback) return;
+
+                        if (len === 0) {
+                            vinCounter.textContent = '17 նիշ (VIN) կամ Frame';
+                            vinCounter.className = 'text-xs font-mono font-bold px-2.5 py-0.5 rounded bg-gray-800 text-gray-400 border border-gray-700';
+                            if (vinStatusIcon) vinStatusIcon.innerHTML = '<i class="fa-solid fa-car"></i>';
+                            vinFeedback.textContent = defaultVinHint;
+                            vinFeedback.className = 'text-xs text-gray-400 mt-1.5 min-h-[18px]';
+                            vinInput.classList.remove('border-emerald-500', 'border-amber-500');
+                        } else if (status.isJdmFrame) {
+                            vinCounter.textContent = '✓ Ճապոնական թափքի համար (Frame)';
+                            vinCounter.className = 'text-xs font-bold px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/40';
+                            if (vinStatusIcon) vinStatusIcon.innerHTML = '<i class="fa-solid fa-check text-emerald-400"></i>';
+                            vinFeedback.textContent = 'Ճապոնական թափքի համարի (Frame) ձևաչափը ճանաչված է։';
+                            vinFeedback.className = 'text-xs text-emerald-400 mt-1.5 min-h-[18px]';
+                            vinInput.classList.remove('border-amber-500');
+                            vinInput.classList.add('border-emerald-500');
+                        } else if (status.isStandardVin) {
+                            vinCounter.textContent = '✓ Ստանդարտ VIN կոդ (17/17)';
+                            vinCounter.className = 'text-xs font-bold px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/40';
+                            if (vinStatusIcon) vinStatusIcon.innerHTML = '<i class="fa-solid fa-check text-emerald-400"></i>';
+                            vinFeedback.textContent = 'Ստանդարտ 17-նիշանոց VIN կոդը ճիշտ է։';
+                            vinFeedback.className = 'text-xs text-emerald-400 mt-1.5 min-h-[18px]';
+                            vinInput.classList.remove('border-amber-500');
+                            vinInput.classList.add('border-emerald-500');
+                        } else if (status.hasHyphen) {
+                            vinCounter.textContent = 'Frame ձևաչափ (' + len + ' նիշ)';
+                            vinCounter.className = 'text-xs font-mono font-bold px-2.5 py-0.5 rounded bg-amber-500/15 text-amber-400 border border-amber-500/40';
+                            if (vinStatusIcon) vinStatusIcon.innerHTML = '<i class="fa-solid fa-car text-amber-400"></i>';
+                            vinFeedback.textContent = 'Շարունակեք մուտքագրել թվերը գծիկից հետո (օրինակ՝ NT30-123456)։';
+                            vinFeedback.className = 'text-xs text-amber-400 mt-1.5 min-h-[18px]';
+                            vinInput.classList.remove('border-emerald-500');
+                            vinInput.classList.add('border-amber-500');
+                        } else {
+                            vinCounter.textContent = len + ' / 17 նիշ (կամ Frame)';
+                            vinCounter.className = 'text-xs font-mono font-bold px-2.5 py-0.5 rounded bg-amber-500/15 text-amber-400 border border-amber-500/40';
+                            if (vinStatusIcon) vinStatusIcon.innerHTML = '<i class="fa-solid fa-car text-amber-400"></i>';
+                            if (len === 17 && status.hasForbiddenVinChars) {
+                                vinFeedback.textContent = 'Ուշադրություն․ 17-նիշանի VIN կոդում I, O, Q տառեր սովորաբար չեն լինում (հնարավոր է 1 կամ 0 է)։';
+                            } else {
+                                vinFeedback.textContent = 'Մուտքագրված է ' + len + ' նիշ։ 17 նիշ՝ VIN-ի համար, կամ ավելացրեք «-»՝ ճապոնական Frame-ի համար։';
+                            }
+                            vinFeedback.className = 'text-xs text-amber-400 mt-1.5 min-h-[18px]';
+                            vinInput.classList.remove('border-emerald-500');
+                            vinInput.classList.add('border-amber-500');
+                        }
+                    });
+                }
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initApp, { once: true });
+            } else {
+                initApp();
+            }
+        })();
+    </script>
+</body>
+</html>
